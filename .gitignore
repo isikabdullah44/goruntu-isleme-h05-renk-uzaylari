@@ -1,0 +1,4 @@
+renk
+renk_cuda
+*.o
+.DS_Store
